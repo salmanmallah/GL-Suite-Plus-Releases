@@ -1,0 +1,8 @@
+﻿{
+  "version": "1.8.2",
+  "downloadUrl": "https://github.com/salmanmallah/GL-Suite-Plus-Releases/releases/download/v1.8.2/GL-Suite-Plus-Setup.exe",
+  "sha256": "2D752454A75FB14CF67C28FBA53A59B7CE6FD092F14BBA2120E3052AB5037244",
+  "sizeBytes": 211168116,
+  "publishedUtc": "2026-12-25T20:14:00Z",
+  "notes": "Fixed CPU TEMP 531 C (:0.0 format), added Setup UAC manifest, in-app SHA-256 updater, and logged defaults."
+}
