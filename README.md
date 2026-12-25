@@ -1,12 +1,14 @@
 # GL Suite+ Official Releases
 
-Public download channel for **GL Suite+** (`GL-Suite-Plus-Setup.exe`) by **SALMANisLIVEE**.
+Official public download portal and release archive for **GL Suite+** (`GL-Suite-Plus-Setup.exe`) by **SALMANisLIVEE**.
 
-- **Latest Release:** [Releases](https://github.com/salmanmallah/GL-Suite-Plus-Releases/releases/latest)
+- **Download Website:** https://salmanmallah.github.io/GL-Suite-Plus-Releases/
+- **Direct Installer (`v1.8.4`):** [Download GL-Suite-Plus-Setup.exe](https://github.com/salmanmallah/GL-Suite-Plus-Releases/releases/latest/download/GL-Suite-Plus-Setup.exe)
+- **All Releases:** [GitHub Releases](https://github.com/salmanmallah/GL-Suite-Plus-Releases/releases)
 - **Discord Community:** https://discord.gg/D4CuM3HxPp
 - **YouTube:** https://www.youtube.com/@SALMANisLIVEE
 
-## Latest Checksum (`v1.8.3`)
-- **File:** `GL-Suite-Plus-Setup.exe` (`211168116` bytes)
-- **SHA-256:** `AE792C4974894B8441114C59573D9F5B7D0F4AEE4480F69B4B452BEC5546EFB1`
-- **Windows SmartScreen Note:** If Windows shows an unrecognized app prompt, click **More info -> Run anyway** after verifying the SHA-256 above. In-app updates verify this SHA-256 automatically before running setup.
+## Latest Checksum (`v1.8.4`)
+- **File:** `GL-Suite-Plus-Setup.exe` (`211,188,596` bytes, `201.4 MB`)
+- **SHA-256:** `1AB41D4FE516BABC7CA19C02CE894BDA2358A2B1AAFB3BB2AFE9300CB171B8B0`
+- **Windows SmartScreen Note:** If Windows shows an unrecognized app prompt, click **More info -> Run anyway** after verifying the SHA-256 checksum above. In-app updates verify this SHA-256 automatically before running setup.
