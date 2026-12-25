@@ -347,10 +347,17 @@ a {
 }
 
 .card-panel {
+  min-width: 0;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 26px;
+}
+
+.hero-copy,
+.hero-showcase,
+.feature-card {
+  min-width: 0;
 }
 
 .card-panel h2 {
@@ -445,6 +452,8 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+  max-width: 100%;
   background: var(--bg-canvas);
   border: 1px solid var(--border-strong);
   border-radius: 10px;
@@ -568,7 +577,7 @@ a {
 @media (max-width: 960px) {
   .hero-grid,
   .verify-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .feature-grid {
@@ -592,7 +601,11 @@ a {
   }
 
   .feature-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card-panel {
+    padding: 18px;
   }
 }
 
